@@ -1,0 +1,15 @@
+prueba.python 
+next background
+print (" hola amiguis ")
+import:.time(1)
+print ("bailaremos hoy")
+time.sleep(1)
+respuesta= input ("¿si o no?")
+if respuesta == "si" :
+print("reproduccion sonido baila mi corazon")
+spin=(15)
+repeat(100)
+spin= (15)
+elif respuesta == "no":
+next background (Basquetball2)
+print("regresa bailar")
